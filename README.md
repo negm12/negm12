@@ -67,5 +67,7 @@ At **[Fawry](https://fawry.com)**, Egypt's leading e-payments network, I build c
 
 ### Contact
 
+📄 **[Download my CV (PDF)](https://github.com/negm12/negm12/raw/main/Mohamed_Negm_CV.pdf)**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Negm-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-negm-2529a617b/)
 [![Email](https://img.shields.io/badge/Email-negmm7588%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:negmm7588@gmail.com)
